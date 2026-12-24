@@ -25,7 +25,7 @@ export function Applications() {
             <p className="eyebrow mt-1 text-brass">Master Plumber · Lic. 0000</p>
             <div className="mt-4 h-px w-10 bg-brass" />
             <p className="mt-4 font-mono text-[0.72rem] leading-relaxed text-slate">
-              (800) 555-0142
+              055 052 9015
               <br />
               jordan@tidewell.example
             </p>

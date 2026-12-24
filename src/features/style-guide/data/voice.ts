@@ -29,5 +29,5 @@ export const MECHANICS = [
   ['Prices', '$185 in conversation; $1,480.00 on estimates and invoices. Never “from just”.'],
   ['Times', '9:00–11:00, 45 min, 2-year guarantee. Numerals, always.'],
   ['Measurements', '¾″ copper, 60 psi, 199,000 BTU. Set in mono where they matter.'],
-  ['Phone', '(800) 555-0142, in mono wherever it is the main action.'],
+  ['Phone', '055 052 9015, in mono wherever it is the main action.'],
 ]

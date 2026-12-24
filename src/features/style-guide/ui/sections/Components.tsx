@@ -64,7 +64,7 @@ export function Components() {
             </Cell>
             <Cell label="with icon" classes={btn('primary')}>
               <button type="button" className={btn('primary')}>
-                <Phone size={16} aria-hidden /> (800) 555-0142
+                <Phone size={16} aria-hidden /> 055 052 9015
               </button>
             </Cell>
           </div>
@@ -246,7 +246,7 @@ export function Components() {
               ))}
             </div>
             <div className="flex items-center gap-4">
-              <span className="hidden font-mono text-[0.8125rem] sm:inline">(800) 555-0142</span>
+              <span className="hidden font-mono text-[0.8125rem] sm:inline">055 052 9015</span>
               <button type="button" className={btn('primary', BUTTON.sm)}>Book a visit</button>
             </div>
           </div>

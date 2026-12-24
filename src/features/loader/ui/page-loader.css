@@ -1,0 +1,72 @@
+/*
+ * Page loader: the drop draws itself, fills with water as the page loads, then the water
+ * floods the screen in the hero's colour and the loader fades into the hero.
+ */
+
+.loader {
+  transition:
+    opacity 0.6s var(--ease-standard),
+    visibility 0s linear 0.6s;
+}
+
+.loader[data-leaving] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* The drop's outline draws itself once, from the tip round */
+.loader-outline {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: loader-draw 1.3s var(--ease-enter) 0.15s forwards;
+}
+
+@keyframes loader-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Water inside the drop, and the crest of the flood: waves sliding sideways */
+.loader-wave {
+  animation: loader-wave 2.4s linear infinite;
+}
+
+.loader-wave--slow {
+  animation-duration: 3.8s;
+  animation-direction: reverse;
+}
+
+@keyframes loader-wave {
+  to {
+    transform: translateX(-80px);
+  }
+}
+
+.loader-crest {
+  animation: loader-crest 2.2s linear infinite;
+}
+
+.loader-crest--slow {
+  animation-duration: 3.4s;
+  animation-direction: reverse;
+}
+
+@keyframes loader-crest {
+  to {
+    transform: translateX(-200px);
+  }
+}
+
+/* Corner labels and the counter arrive after the outline has started */
+.loader-fade {
+  animation: loader-fade 1s var(--ease-enter) both;
+}
+
+@keyframes loader-fade {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}

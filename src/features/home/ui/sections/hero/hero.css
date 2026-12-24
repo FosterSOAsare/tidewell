@@ -1,0 +1,18 @@
+/* Scroll cue: a drop running down a thin line. (Everything else in the hero is animated with Motion.) */
+.hero-trickle {
+  animation: hero-trickle 2.4s var(--ease-standard) infinite;
+}
+
+@keyframes hero-trickle {
+  from {
+    transform: translateY(-0.5rem);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(3rem);
+    opacity: 0;
+  }
+}

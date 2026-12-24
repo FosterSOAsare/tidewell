@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12343b" />
+    <meta
+      name="description"
+      content="Tidewell: licensed master plumbers for repairs, re-pipes and fixture installation. Fixed written prices and a ten-year guarantee."
+    />
+    <title>Tidewell · Master Plumbers</title>
+    <link rel="preload" as="image" href="/images/wall-tap.jpg" fetchpriority="high" />
+    <script>
+      // The home page opens on a Deep Tide loader: paint that colour before the app mounts, so there's no white flash.
+      if (location.pathname === '/') document.documentElement.style.background = '#12343b'
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
